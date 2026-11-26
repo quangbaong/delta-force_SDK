@@ -1,0 +1,1813 @@
+{
+  "target": "com.garena.game.df",
+  "version": "1.203.37119.4301",
+  "arch": "arm64-v8a",
+  "binary": "libUE4.so",
+  "packages_count": 360,
+  "enums_count": 3732,
+  "structs_count": 9020,
+  "classes_count": 12627,
+  "functions_count": 59265,
+  "packages": {
+    "/Script/ACLPlugin": {
+      "enums": 5,
+      "structs": 0,
+      "classes": 7
+    },
+    "/Script/AIModule": {
+      "enums": 51,
+      "structs": 38,
+      "classes": 173
+    },
+    "/Script/ActorSequence": {
+      "enums": 1,
+      "structs": 3,
+      "classes": 3
+    },
+    "/Script/AkAudio": {
+      "enums": 31,
+      "structs": 55,
+      "classes": 99
+    },
+    "/Script/AnalysisCommon": {
+      "enums": 4,
+      "structs": 13,
+      "classes": 0
+    },
+    "/Script/AndroidDeviceProfileSelector": {
+      "enums": 2,
+      "structs": 3,
+      "classes": 2
+    },
+    "/Script/AndroidMediaFactory": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 1
+    },
+    "/Script/AndroidPermission": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 2
+    },
+    "/Script/AndroidRuntimeSettings": {
+      "enums": 9,
+      "structs": 2,
+      "classes": 1
+    },
+    "/Script/AnimGraphRuntime": {
+      "enums": 26,
+      "structs": 81,
+      "classes": 6
+    },
+    "/Script/AnimationCore": {
+      "enums": 2,
+      "structs": 18,
+      "classes": 1
+    },
+    "/Script/AntiCheatExpertSDK": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 1
+    },
+    "/Script/AppleImageUtils": {
+      "enums": 2,
+      "structs": 1,
+      "classes": 2
+    },
+    "/Script/ArchVisCharacter": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 2
+    },
+    "/Script/Arena": {
+      "enums": 0,
+      "structs": 3,
+      "classes": 26
+    },
+    "/Script/AssetManagerEx": {
+      "enums": 1,
+      "structs": 4,
+      "classes": 1
+    },
+    "/Script/AssetPackerPakFileUtilities": {
+      "enums": 2,
+      "structs": 5,
+      "classes": 2
+    },
+    "/Script/AssetPackerRuntime": {
+      "enums": 7,
+      "structs": 17,
+      "classes": 6
+    },
+    "/Script/AssetRegistry": {
+      "enums": 1,
+      "structs": 6,
+      "classes": 4
+    },
+    "/Script/AssetTags": {
+      "enums": 1,
+      "structs": 0,
+      "classes": 1
+    },
+    "/Script/AsyncTraceSystem": {
+      "enums": 0,
+      "structs": 9,
+      "classes": 1
+    },
+    "/Script/AudioMixer": {
+      "enums": 6,
+      "structs": 5,
+      "classes": 8
+    },
+    "/Script/AudioPlatformConfiguration": {
+      "enums": 1,
+      "structs": 1,
+      "classes": 0
+    },
+    "/Script/AugmentedReality": {
+      "enums": 24,
+      "structs": 7,
+      "classes": 32
+    },
+    "/Script/AutomatedTesting": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 6
+    },
+    "/Script/AutomationUtils": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 1
+    },
+    "/Script/AvatarSystem": {
+      "enums": 3,
+      "structs": 54,
+      "classes": 17
+    },
+    "/Script/BPIniConfigHelper": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 1
+    },
+    "/Script/BPSpline": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 2
+    },
+    "/Script/BaseSystem": {
+      "enums": 0,
+      "structs": 11,
+      "classes": 7
+    },
+    "/Script/BattleField": {
+      "enums": 27,
+      "structs": 72,
+      "classes": 70
+    },
+    "/Script/BetterSpline": {
+      "enums": 1,
+      "structs": 3,
+      "classes": 2
+    },
+    "/Script/BinariesPatchFeature": {
+      "enums": 1,
+      "structs": 0,
+      "classes": 0
+    },
+    "/Script/BinkMediaPlayer": {
+      "enums": 5,
+      "structs": 1,
+      "classes": 6
+    },
+    "/Script/BlueprintNodeTemplate": {
+      "enums": 1,
+      "structs": 2,
+      "classes": 5
+    },
+    "/Script/BombDefusal": {
+      "enums": 77,
+      "structs": 96,
+      "classes": 235
+    },
+    "/Script/BoostBridge": {
+      "enums": 0,
+      "structs": 1,
+      "classes": 0
+    },
+    "/Script/BpExpansionActions": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 1
+    },
+    "/Script/Breakthrough": {
+      "enums": 98,
+      "structs": 202,
+      "classes": 681
+    },
+    "/Script/BuildPatchServices": {
+      "enums": 0,
+      "structs": 5,
+      "classes": 1
+    },
+    "/Script/CableComponent": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 2
+    },
+    "/Script/CaptureStudio": {
+      "enums": 0,
+      "structs": 2,
+      "classes": 4
+    },
+    "/Script/ChaosSolvers": {
+      "enums": 0,
+      "structs": 3,
+      "classes": 0
+    },
+    "/Script/CinematicCamera": {
+      "enums": 1,
+      "structs": 7,
+      "classes": 4
+    },
+    "/Script/ClothingSystemRuntimeInterface": {
+      "enums": 0,
+      "structs": 7,
+      "classes": 5
+    },
+    "/Script/CodeUsageTracker": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 1
+    },
+    "/Script/CoreUObject": {
+      "enums": 14,
+      "structs": 70,
+      "classes": 8
+    },
+    "/Script/CustomStats": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 2
+    },
+    "/Script/CutsceneUIPreviewRuntime": {
+      "enums": 8,
+      "structs": 15,
+      "classes": 12
+    },
+    "/Script/DFCharacterFashionTool": {
+      "enums": 0,
+      "structs": 1,
+      "classes": 1
+    },
+    "/Script/DFCharacterProfiler": {
+      "enums": 0,
+      "structs": 1,
+      "classes": 1
+    },
+    "/Script/DFGameLoading": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 54
+    },
+    "/Script/DFHeightFogManager": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 2
+    },
+    "/Script/DFImGuiFramework": {
+      "enums": 2,
+      "structs": 0,
+      "classes": 6
+    },
+    "/Script/DFLoading": {
+      "enums": 3,
+      "structs": 3,
+      "classes": 4
+    },
+    "/Script/DFM": {
+      "enums": 0,
+      "structs": 1,
+      "classes": 5
+    },
+    "/Script/DFMAI": {
+      "enums": 5,
+      "structs": 14,
+      "classes": 5
+    },
+    "/Script/DFMAbility": {
+      "enums": 72,
+      "structs": 223,
+      "classes": 606
+    },
+    "/Script/DFMAnalysTool": {
+      "enums": 3,
+      "structs": 2,
+      "classes": 3
+    },
+    "/Script/DFMAssetPackerRuntime": {
+      "enums": 0,
+      "structs": 1,
+      "classes": 1
+    },
+    "/Script/DFMAudio": {
+      "enums": 7,
+      "structs": 30,
+      "classes": 48
+    },
+    "/Script/DFMCommon": {
+      "enums": 4,
+      "structs": 0,
+      "classes": 5
+    },
+    "/Script/DFMDeviceLevel": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 1
+    },
+    "/Script/DFMDeviceSettings": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 2
+    },
+    "/Script/DFMElevator": {
+      "enums": 2,
+      "structs": 0,
+      "classes": 3
+    },
+    "/Script/DFMFighting": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 15
+    },
+    "/Script/DFMFoliage": {
+      "enums": 2,
+      "structs": 2,
+      "classes": 2
+    },
+    "/Script/DFMGameChat": {
+      "enums": 1,
+      "structs": 0,
+      "classes": 1
+    },
+    "/Script/DFMGameHud": {
+      "enums": 97,
+      "structs": 173,
+      "classes": 1488
+    },
+    "/Script/DFMGameLaunch": {
+      "enums": 1,
+      "structs": 3,
+      "classes": 20
+    },
+    "/Script/DFMGameLoading": {
+      "enums": 5,
+      "structs": 11,
+      "classes": 35
+    },
+    "/Script/DFMGameSDK": {
+      "enums": 20,
+      "structs": 37,
+      "classes": 58
+    },
+    "/Script/DFMGameSDKGameplay": {
+      "enums": 0,
+      "structs": 1,
+      "classes": 3
+    },
+    "/Script/DFMGameUserInterface": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 1
+    },
+    "/Script/DFMGamepadInput": {
+      "enums": 12,
+      "structs": 20,
+      "classes": 29
+    },
+    "/Script/DFMGameplay": {
+      "enums": 520,
+      "structs": 1392,
+      "classes": 2445
+    },
+    "/Script/DFMGameplayBase": {
+      "enums": 0,
+      "structs": 1,
+      "classes": 1
+    },
+    "/Script/DFMGameplayBuff": {
+      "enums": 1,
+      "structs": 12,
+      "classes": 3
+    },
+    "/Script/DFMGameplayExtension": {
+      "enums": 3,
+      "structs": 5,
+      "classes": 16
+    },
+    "/Script/DFMGlobalDefines": {
+      "enums": 190,
+      "structs": 1024,
+      "classes": 143
+    },
+    "/Script/DFMInstallBundleManager": {
+      "enums": 0,
+      "structs": 1,
+      "classes": 1
+    },
+    "/Script/DFMInteractiveEmote": {
+      "enums": 24,
+      "structs": 27,
+      "classes": 53
+    },
+    "/Script/DFMIrisSeamless": {
+      "enums": 4,
+      "structs": 4,
+      "classes": 22
+    },
+    "/Script/DFMItemFeatures": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 4
+    },
+    "/Script/DFMLightCoordinate": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 2
+    },
+    "/Script/DFMLocalization": {
+      "enums": 4,
+      "structs": 12,
+      "classes": 12
+    },
+    "/Script/DFMLocalizationFont": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 1
+    },
+    "/Script/DFMLuaSupport": {
+      "enums": 3,
+      "structs": 3,
+      "classes": 18
+    },
+    "/Script/DFMMapGameplayConfig": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 2
+    },
+    "/Script/DFMObserverMode": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 2
+    },
+    "/Script/DFMPSO": {
+      "enums": 5,
+      "structs": 2,
+      "classes": 4
+    },
+    "/Script/DFMParticleBenchmark": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 3
+    },
+    "/Script/DFMPlatform": {
+      "enums": 11,
+      "structs": 7,
+      "classes": 13
+    },
+    "/Script/DFMQuest": {
+      "enums": 23,
+      "structs": 23,
+      "classes": 168
+    },
+    "/Script/DFMReplaySystem": {
+      "enums": 6,
+      "structs": 5,
+      "classes": 25
+    },
+    "/Script/DFMShowDirector": {
+      "enums": 4,
+      "structs": 27,
+      "classes": 12
+    },
+    "/Script/DFMStartupAssetTracker": {
+      "enums": 0,
+      "structs": 2,
+      "classes": 1
+    },
+    "/Script/DFMTOD": {
+      "enums": 0,
+      "structs": 2,
+      "classes": 2
+    },
+    "/Script/DFMTsunamiImpact": {
+      "enums": 3,
+      "structs": 3,
+      "classes": 3
+    },
+    "/Script/DFMVehicle": {
+      "enums": 47,
+      "structs": 289,
+      "classes": 302
+    },
+    "/Script/DFMWeaponAssemble": {
+      "enums": 13,
+      "structs": 29,
+      "classes": 42
+    },
+    "/Script/DFMWeaponExtension": {
+      "enums": 0,
+      "structs": 3,
+      "classes": 3
+    },
+    "/Script/DFMWeaponSkinBussiness": {
+      "enums": 33,
+      "structs": 64,
+      "classes": 86
+    },
+    "/Script/DFMultiprocessingSocket": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 6
+    },
+    "/Script/DFSafe": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 1
+    },
+    "/Script/DFScreenShotTool": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 2
+    },
+    "/Script/DFScrollCore": {
+      "enums": 0,
+      "structs": 1,
+      "classes": 1
+    },
+    "/Script/DFScrollExpandAbilitySet": {
+      "enums": 1,
+      "structs": 2,
+      "classes": 0
+    },
+    "/Script/DFSharedMemory": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 3
+    },
+    "/Script/DFSkinBussinessDefines": {
+      "enums": 0,
+      "structs": 2,
+      "classes": 1
+    },
+    "/Script/DFXunYou": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 1
+    },
+    "/Script/DSNetwork": {
+      "enums": 0,
+      "structs": 4,
+      "classes": 13
+    },
+    "/Script/DSPlaybackTool": {
+      "enums": 14,
+      "structs": 78,
+      "classes": 1
+    },
+    "/Script/DWorldTools": {
+      "enums": 0,
+      "structs": 2,
+      "classes": 0
+    },
+    "/Script/DataTableDelta": {
+      "enums": 2,
+      "structs": 10,
+      "classes": 4
+    },
+    "/Script/DataTableLoader": {
+      "enums": 1,
+      "structs": 12,
+      "classes": 5
+    },
+    "/Script/DeepLink": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 1
+    },
+    "/Script/DestructionClusterRuntime": {
+      "enums": 1,
+      "structs": 1,
+      "classes": 11
+    },
+    "/Script/DestructionCombustibleRuntime": {
+      "enums": 4,
+      "structs": 6,
+      "classes": 6
+    },
+    "/Script/DestructionLevelRuntime": {
+      "enums": 0,
+      "structs": 8,
+      "classes": 4
+    },
+    "/Script/Duel": {
+      "enums": 6,
+      "structs": 13,
+      "classes": 14
+    },
+    "/Script/Engine": {
+      "enums": 477,
+      "structs": 785,
+      "classes": 1076
+    },
+    "/Script/EngineMessages": {
+      "enums": 0,
+      "structs": 7,
+      "classes": 0
+    },
+    "/Script/EngineSettings": {
+      "enums": 4,
+      "structs": 2,
+      "classes": 7
+    },
+    "/Script/ExCommonUI": {
+      "enums": 6,
+      "structs": 2,
+      "classes": 29
+    },
+    "/Script/EyeTracker": {
+      "enums": 1,
+      "structs": 2,
+      "classes": 1
+    },
+    "/Script/FacialAnimation": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 1
+    },
+    "/Script/FieldSystemCore": {
+      "enums": 7,
+      "structs": 0,
+      "classes": 0
+    },
+    "/Script/FileMgr": {
+      "enums": 1,
+      "structs": 1,
+      "classes": 5
+    },
+    "/Script/Foliage": {
+      "enums": 6,
+      "structs": 4,
+      "classes": 15
+    },
+    "/Script/GM": {
+      "enums": 1,
+      "structs": 2,
+      "classes": 8
+    },
+    "/Script/GMForQA": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 2
+    },
+    "/Script/GPAIBase": {
+      "enums": 25,
+      "structs": 29,
+      "classes": 53
+    },
+    "/Script/GPAbility": {
+      "enums": 4,
+      "structs": 12,
+      "classes": 22
+    },
+    "/Script/GPAbilityBase": {
+      "enums": 1,
+      "structs": 43,
+      "classes": 7
+    },
+    "/Script/GPAnimPhysics": {
+      "enums": 0,
+      "structs": 1,
+      "classes": 1
+    },
+    "/Script/GPAnimation": {
+      "enums": 0,
+      "structs": 2,
+      "classes": 2
+    },
+    "/Script/GPAttribute": {
+      "enums": 2,
+      "structs": 18,
+      "classes": 7
+    },
+    "/Script/GPAudioRuntime": {
+      "enums": 55,
+      "structs": 118,
+      "classes": 86
+    },
+    "/Script/GPCamera": {
+      "enums": 0,
+      "structs": 2,
+      "classes": 1
+    },
+    "/Script/GPCutScene": {
+      "enums": 18,
+      "structs": 11,
+      "classes": 32
+    },
+    "/Script/GPDeformable": {
+      "enums": 7,
+      "structs": 30,
+      "classes": 23
+    },
+    "/Script/GPEncryption": {
+      "enums": 0,
+      "structs": 2,
+      "classes": 6
+    },
+    "/Script/GPFightConfigUtility": {
+      "enums": 1,
+      "structs": 1,
+      "classes": 2
+    },
+    "/Script/GPGameFlow": {
+      "enums": 1,
+      "structs": 0,
+      "classes": 9
+    },
+    "/Script/GPGameHud": {
+      "enums": 9,
+      "structs": 9,
+      "classes": 37
+    },
+    "/Script/GPGameInput": {
+      "enums": 11,
+      "structs": 16,
+      "classes": 14
+    },
+    "/Script/GPGameLoading": {
+      "enums": 1,
+      "structs": 8,
+      "classes": 6
+    },
+    "/Script/GPGameplay": {
+      "enums": 557,
+      "structs": 1335,
+      "classes": 1170
+    },
+    "/Script/GPGameplayBase": {
+      "enums": 1,
+      "structs": 0,
+      "classes": 0
+    },
+    "/Script/GPGameplayExtension": {
+      "enums": 0,
+      "structs": 2,
+      "classes": 3
+    },
+    "/Script/GPGlobalDefines": {
+      "enums": 117,
+      "structs": 77,
+      "classes": 68
+    },
+    "/Script/GPInstancedStruct": {
+      "enums": 0,
+      "structs": 5,
+      "classes": 1
+    },
+    "/Script/GPInterface": {
+      "enums": 0,
+      "structs": 1,
+      "classes": 3
+    },
+    "/Script/GPLineRenderer": {
+      "enums": 0,
+      "structs": 2,
+      "classes": 1
+    },
+    "/Script/GPMassGamePlay": {
+      "enums": 1,
+      "structs": 60,
+      "classes": 32
+    },
+    "/Script/GPMovieScene": {
+      "enums": 1,
+      "structs": 4,
+      "classes": 8
+    },
+    "/Script/GPNetNotice": {
+      "enums": 1,
+      "structs": 0,
+      "classes": 2
+    },
+    "/Script/GPObjectPool": {
+      "enums": 1,
+      "structs": 1,
+      "classes": 3
+    },
+    "/Script/GPPhysics": {
+      "enums": 2,
+      "structs": 12,
+      "classes": 5
+    },
+    "/Script/GPQuest": {
+      "enums": 24,
+      "structs": 19,
+      "classes": 27
+    },
+    "/Script/GPRecordReplay": {
+      "enums": 0,
+      "structs": 1,
+      "classes": 4
+    },
+    "/Script/GPRenderer": {
+      "enums": 0,
+      "structs": 2,
+      "classes": 1
+    },
+    "/Script/GPResource": {
+      "enums": 21,
+      "structs": 26,
+      "classes": 12
+    },
+    "/Script/GPSettings": {
+      "enums": 9,
+      "structs": 15,
+      "classes": 5
+    },
+    "/Script/GPTools": {
+      "enums": 2,
+      "structs": 1,
+      "classes": 11
+    },
+    "/Script/GPTween": {
+      "enums": 1,
+      "structs": 0,
+      "classes": 5
+    },
+    "/Script/GPUserInterface": {
+      "enums": 37,
+      "structs": 35,
+      "classes": 155
+    },
+    "/Script/GPUserInterfaceCore": {
+      "enums": 30,
+      "structs": 20,
+      "classes": 24
+    },
+    "/Script/GPWeaponDefineForPlugin": {
+      "enums": 30,
+      "structs": 39,
+      "classes": 2
+    },
+    "/Script/GPWeaponExten": {
+      "enums": 0,
+      "structs": 1,
+      "classes": 4
+    },
+    "/Script/GPWeaponFSM": {
+      "enums": 2,
+      "structs": 7,
+      "classes": 7
+    },
+    "/Script/GPWeaponFallback": {
+      "enums": 0,
+      "structs": 2,
+      "classes": 2
+    },
+    "/Script/GPWeaponRuntime": {
+      "enums": 22,
+      "structs": 92,
+      "classes": 145
+    },
+    "/Script/GameCore": {
+      "enums": 23,
+      "structs": 35,
+      "classes": 55
+    },
+    "/Script/Gamelet": {
+      "enums": 2,
+      "structs": 0,
+      "classes": 10
+    },
+    "/Script/GameletJsEnv": {
+      "enums": 0,
+      "structs": 3,
+      "classes": 8
+    },
+    "/Script/GameplayAbilities": {
+      "enums": 31,
+      "structs": 83,
+      "classes": 79
+    },
+    "/Script/GameplayTags": {
+      "enums": 5,
+      "structs": 12,
+      "classes": 15
+    },
+    "/Script/GameplayTasks": {
+      "enums": 3,
+      "structs": 1,
+      "classes": 8
+    },
+    "/Script/GeneBatch": {
+      "enums": 10,
+      "structs": 118,
+      "classes": 11
+    },
+    "/Script/GeneBatchBlueprintGlue": {
+      "enums": 1,
+      "structs": 9,
+      "classes": 2
+    },
+    "/Script/GeneBatchRuntime": {
+      "enums": 0,
+      "structs": 7,
+      "classes": 9
+    },
+    "/Script/GeneBatchValidation": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 1
+    },
+    "/Script/GeneEvo": {
+      "enums": 0,
+      "structs": 2,
+      "classes": 0
+    },
+    "/Script/GeneKit": {
+      "enums": 7,
+      "structs": 5,
+      "classes": 7
+    },
+    "/Script/GenericUtilityLibrary": {
+      "enums": 0,
+      "structs": 2,
+      "classes": 0
+    },
+    "/Script/GeometryCache": {
+      "enums": 0,
+      "structs": 4,
+      "classes": 11
+    },
+    "/Script/GeometryCacheTracks": {
+      "enums": 0,
+      "structs": 3,
+      "classes": 2
+    },
+    "/Script/GeometryCollectionCore": {
+      "enums": 1,
+      "structs": 5,
+      "classes": 0
+    },
+    "/Script/GeometryCollectionSimulationCore": {
+      "enums": 6,
+      "structs": 0,
+      "classes": 0
+    },
+    "/Script/GlobalMessageRuntime": {
+      "enums": 2,
+      "structs": 5,
+      "classes": 7
+    },
+    "/Script/GooglePAD": {
+      "enums": 4,
+      "structs": 0,
+      "classes": 1
+    },
+    "/Script/GraphicMathUtils": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 1
+    },
+    "/Script/HTN": {
+      "enums": 5,
+      "structs": 2,
+      "classes": 41
+    },
+    "/Script/Hall": {
+      "enums": 31,
+      "structs": 32,
+      "classes": 102
+    },
+    "/Script/HeadMountedDisplay": {
+      "enums": 6,
+      "structs": 1,
+      "classes": 7
+    },
+    "/Script/HotPatcherRuntime": {
+      "enums": 6,
+      "structs": 37,
+      "classes": 5
+    },
+    "/Script/HudFramework": {
+      "enums": 5,
+      "structs": 8,
+      "classes": 12
+    },
+    "/Script/INTLCore": {
+      "enums": 18,
+      "structs": 65,
+      "classes": 5
+    },
+    "/Script/ImGui": {
+      "enums": 3,
+      "structs": 3,
+      "classes": 3
+    },
+    "/Script/ImageStyleCustom": {
+      "enums": 0,
+      "structs": 1,
+      "classes": 1
+    },
+    "/Script/ImageStyleRuntime": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 2
+    },
+    "/Script/ImageWrapper": {
+      "enums": 2,
+      "structs": 0,
+      "classes": 0
+    },
+    "/Script/ImageWriteQueue": {
+      "enums": 1,
+      "structs": 1,
+      "classes": 1
+    },
+    "/Script/ImgMedia": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 1
+    },
+    "/Script/ImgMediaFactory": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 1
+    },
+    "/Script/InputCore": {
+      "enums": 4,
+      "structs": 1,
+      "classes": 1
+    },
+    "/Script/Intro": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 3
+    },
+    "/Script/IosSdkTool": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 1
+    },
+    "/Script/IrisWorld": {
+      "enums": 5,
+      "structs": 14,
+      "classes": 63
+    },
+    "/Script/JsonUtilities": {
+      "enums": 0,
+      "structs": 1,
+      "classes": 1
+    },
+    "/Script/KantanChartsDatasource": {
+      "enums": 0,
+      "structs": 1,
+      "classes": 4
+    },
+    "/Script/KantanChartsSlate": {
+      "enums": 7,
+      "structs": 10,
+      "classes": 5
+    },
+    "/Script/KantanChartsUMG": {
+      "enums": 0,
+      "structs": 2,
+      "classes": 13
+    },
+    "/Script/LAI": {
+      "enums": 1,
+      "structs": 5,
+      "classes": 10
+    },
+    "/Script/Landscape": {
+      "enums": 14,
+      "structs": 32,
+      "classes": 36
+    },
+    "/Script/LandscapeDecal": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 4
+    },
+    "/Script/LensFlareProxy": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 1
+    },
+    "/Script/LevelSequence": {
+      "enums": 1,
+      "structs": 14,
+      "classes": 13
+    },
+    "/Script/LightPropagationVolumeRuntime": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 1
+    },
+    "/Script/LitePackage": {
+      "enums": 0,
+      "structs": 2,
+      "classes": 2
+    },
+    "/Script/LiteSequence": {
+      "enums": 7,
+      "structs": 18,
+      "classes": 13
+    },
+    "/Script/LogTrack": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 1
+    },
+    "/Script/LogVisualizerInGame": {
+      "enums": 0,
+      "structs": 1,
+      "classes": 1
+    },
+    "/Script/MRMesh": {
+      "enums": 1,
+      "structs": 1,
+      "classes": 3
+    },
+    "/Script/MassEntity": {
+      "enums": 3,
+      "structs": 31,
+      "classes": 10
+    },
+    "/Script/MassSimulation": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 3
+    },
+    "/Script/MaterialShaderQualitySettings": {
+      "enums": 3,
+      "structs": 1,
+      "classes": 2
+    },
+    "/Script/MediaAssets": {
+      "enums": 6,
+      "structs": 2,
+      "classes": 11
+    },
+    "/Script/MediaCompositing": {
+      "enums": 0,
+      "structs": 2,
+      "classes": 2
+    },
+    "/Script/MediaUtils": {
+      "enums": 1,
+      "structs": 2,
+      "classes": 0
+    },
+    "/Script/MergeRuntime": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 2
+    },
+    "/Script/MeshDecal": {
+      "enums": 0,
+      "structs": 1,
+      "classes": 4
+    },
+    "/Script/MeshDescription": {
+      "enums": 1,
+      "structs": 7,
+      "classes": 3
+    },
+    "/Script/MessageTags": {
+      "enums": 5,
+      "structs": 13,
+      "classes": 15
+    },
+    "/Script/MetaDorian": {
+      "enums": 1,
+      "structs": 0,
+      "classes": 48
+    },
+    "/Script/MetaExtra": {
+      "enums": 1,
+      "structs": 1,
+      "classes": 4
+    },
+    "/Script/MetaStatistics": {
+      "enums": 0,
+      "structs": 6,
+      "classes": 2
+    },
+    "/Script/MetaperfSupport": {
+      "enums": 0,
+      "structs": 3,
+      "classes": 1
+    },
+    "/Script/MobilePatchingUtils": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 3
+    },
+    "/Script/ModularRuntime": {
+      "enums": 0,
+      "structs": 1,
+      "classes": 1
+    },
+    "/Script/MoviePlayer": {
+      "enums": 1,
+      "structs": 0,
+      "classes": 1
+    },
+    "/Script/MovieScene": {
+      "enums": 14,
+      "structs": 76,
+      "classes": 21
+    },
+    "/Script/MovieSceneCapture": {
+      "enums": 2,
+      "structs": 6,
+      "classes": 20
+    },
+    "/Script/MovieSceneTracks": {
+      "enums": 4,
+      "structs": 69,
+      "classes": 70
+    },
+    "/Script/MultiWorld": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 1
+    },
+    "/Script/MusicFest": {
+      "enums": 4,
+      "structs": 9,
+      "classes": 44
+    },
+    "/Script/MysticalSkinDT": {
+      "enums": 4,
+      "structs": 12,
+      "classes": 0
+    },
+    "/Script/NZLuaRuntime": {
+      "enums": 1,
+      "structs": 1,
+      "classes": 4
+    },
+    "/Script/NavigationSystem": {
+      "enums": 4,
+      "structs": 9,
+      "classes": 40
+    },
+    "/Script/NetCore": {
+      "enums": 0,
+      "structs": 1,
+      "classes": 1
+    },
+    "/Script/NetworkControl": {
+      "enums": 1,
+      "structs": 0,
+      "classes": 1
+    },
+    "/Script/ObjectConfig": {
+      "enums": 1,
+      "structs": 3,
+      "classes": 19
+    },
+    "/Script/OnlineSubsystem": {
+      "enums": 2,
+      "structs": 5,
+      "classes": 2
+    },
+    "/Script/OnlineSubsystemUtils": {
+      "enums": 5,
+      "structs": 5,
+      "classes": 39
+    },
+    "/Script/OpenWorldFoliageStreaming": {
+      "enums": 1,
+      "structs": 3,
+      "classes": 5
+    },
+    "/Script/OpenWorldHISM": {
+      "enums": 0,
+      "structs": 4,
+      "classes": 4
+    },
+    "/Script/OpenWorldInstancedStaticMeshProxy": {
+      "enums": 0,
+      "structs": 5,
+      "classes": 4
+    },
+    "/Script/OpenWorldNavigationStreaming": {
+      "enums": 0,
+      "structs": 1,
+      "classes": 3
+    },
+    "/Script/OpenWorldOccluderStreaming": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 3
+    },
+    "/Script/OpenWorldPhysicsStreaming": {
+      "enums": 0,
+      "structs": 2,
+      "classes": 11
+    },
+    "/Script/OpenWorldPrecomputedVisibility": {
+      "enums": 2,
+      "structs": 0,
+      "classes": 8
+    },
+    "/Script/OpenWorldProfileFlowModule": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 1
+    },
+    "/Script/OpenWorldReferenceLink": {
+      "enums": 0,
+      "structs": 4,
+      "classes": 2
+    },
+    "/Script/OpenWorldRuntime": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 3
+    },
+    "/Script/OpenWorldSceneAutommation": {
+      "enums": 0,
+      "structs": 3,
+      "classes": 4
+    },
+    "/Script/OpenWorldSpatialPrecomputedVisibility": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 6
+    },
+    "/Script/OpenWorldStreaming": {
+      "enums": 8,
+      "structs": 70,
+      "classes": 73
+    },
+    "/Script/OpenWorldWaterDataStreaming": {
+      "enums": 4,
+      "structs": 21,
+      "classes": 18
+    },
+    "/Script/Overlay": {
+      "enums": 0,
+      "structs": 1,
+      "classes": 3
+    },
+    "/Script/PBDPhysics": {
+      "enums": 4,
+      "structs": 41,
+      "classes": 4
+    },
+    "/Script/PVE": {
+      "enums": 0,
+      "structs": 1,
+      "classes": 6
+    },
+    "/Script/PacketHandler": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 2
+    },
+    "/Script/PakSelectorRuntime": {
+      "enums": 0,
+      "structs": 3,
+      "classes": 5
+    },
+    "/Script/Paper2D": {
+      "enums": 7,
+      "structs": 13,
+      "classes": 23
+    },
+    "/Script/PerfDogExtension": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 1
+    },
+    "/Script/PerfGear": {
+      "enums": 20,
+      "structs": 37,
+      "classes": 13
+    },
+    "/Script/PerfSnapshot": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 1
+    },
+    "/Script/PermissionMgr": {
+      "enums": 2,
+      "structs": 0,
+      "classes": 4
+    },
+    "/Script/PhysXVehicles": {
+      "enums": 3,
+      "structs": 10,
+      "classes": 10
+    },
+    "/Script/PhysicsCore": {
+      "enums": 3,
+      "structs": 0,
+      "classes": 0
+    },
+    "/Script/PixUI": {
+      "enums": 11,
+      "structs": 0,
+      "classes": 14
+    },
+    "/Script/PixUICanvas": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 1
+    },
+    "/Script/PixUIFileDialog": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 1
+    },
+    "/Script/PixUILog": {
+      "enums": 2,
+      "structs": 0,
+      "classes": 1
+    },
+    "/Script/PixUIProfiler": {
+      "enums": 1,
+      "structs": 0,
+      "classes": 1
+    },
+    "/Script/PixUIRHI": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 3
+    },
+    "/Script/PlatformSceneTrack": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 1
+    },
+    "/Script/PrefabricatorRuntime": {
+      "enums": 1,
+      "structs": 4,
+      "classes": 14
+    },
+    "/Script/ProceduralMeshComponent": {
+      "enums": 1,
+      "structs": 3,
+      "classes": 2
+    },
+    "/Script/PropHunt": {
+      "enums": 11,
+      "structs": 32,
+      "classes": 96
+    },
+    "/Script/PropertyPath": {
+      "enums": 0,
+      "structs": 2,
+      "classes": 0
+    },
+    "/Script/PropertyReplication": {
+      "enums": 1,
+      "structs": 11,
+      "classes": 9
+    },
+    "/Script/RadarChart": {
+      "enums": 4,
+      "structs": 10,
+      "classes": 3
+    },
+    "/Script/RegexInBP": {
+      "enums": 0,
+      "structs": 1,
+      "classes": 1
+    },
+    "/Script/Renderer": {
+      "enums": 0,
+      "structs": 2,
+      "classes": 3
+    },
+    "/Script/ReplicationGraph": {
+      "enums": 0,
+      "structs": 4,
+      "classes": 15
+    },
+    "/Script/ResourceLoadTracker": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 1
+    },
+    "/Script/ResourcesMemoryAnaly": {
+      "enums": 0,
+      "structs": 2,
+      "classes": 2
+    },
+    "/Script/RichTextPlugin": {
+      "enums": 0,
+      "structs": 5,
+      "classes": 2
+    },
+    "/Script/RoadRuntime": {
+      "enums": 0,
+      "structs": 5,
+      "classes": 2
+    },
+    "/Script/RuntimeFilesDownloader": {
+      "enums": 4,
+      "structs": 3,
+      "classes": 4
+    },
+    "/Script/RuntimeHttpRequest": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 1
+    },
+    "/Script/RuntimeIcon": {
+      "enums": 1,
+      "structs": 4,
+      "classes": 3
+    },
+    "/Script/SMExtendedRuntime": {
+      "enums": 0,
+      "structs": 3,
+      "classes": 1
+    },
+    "/Script/SMSystem": {
+      "enums": 3,
+      "structs": 28,
+      "classes": 18
+    },
+    "/Script/SOL": {
+      "enums": 107,
+      "structs": 222,
+      "classes": 427
+    },
+    "/Script/SafeHouse": {
+      "enums": 13,
+      "structs": 7,
+      "classes": 32
+    },
+    "/Script/ScreenCapture": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 4
+    },
+    "/Script/Serialization": {
+      "enums": 0,
+      "structs": 9,
+      "classes": 0
+    },
+    "/Script/SessionMessages": {
+      "enums": 0,
+      "structs": 5,
+      "classes": 0
+    },
+    "/Script/SignificanceManager": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 1
+    },
+    "/Script/SimplygonUObjects": {
+      "enums": 30,
+      "structs": 42,
+      "classes": 29
+    },
+    "/Script/SkeletalMeshMergeRuntime": {
+      "enums": 1,
+      "structs": 6,
+      "classes": 1
+    },
+    "/Script/Slate": {
+      "enums": 19,
+      "structs": 7,
+      "classes": 13
+    },
+    "/Script/SlateCore": {
+      "enums": 45,
+      "structs": 51,
+      "classes": 8
+    },
+    "/Script/SpinePlugin": {
+      "enums": 0,
+      "structs": 2,
+      "classes": 9
+    },
+    "/Script/SpriteAtlas": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 1
+    },
+    "/Script/StandinActor": {
+      "enums": 0,
+      "structs": 1,
+      "classes": 2
+    },
+    "/Script/StaticMeshDescription": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 1
+    },
+    "/Script/StoreReview": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 3
+    },
+    "/Script/StructUtils": {
+      "enums": 0,
+      "structs": 5,
+      "classes": 0
+    },
+    "/Script/SupportAnalysisRuntime": {
+      "enums": 2,
+      "structs": 7,
+      "classes": 3
+    },
+    "/Script/Swarms": {
+      "enums": 2,
+      "structs": 10,
+      "classes": 3
+    },
+    "/Script/TcpMessaging": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 1
+    },
+    "/Script/TextAsset": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 1
+    },
+    "/Script/TextStyleRuntime": {
+      "enums": 0,
+      "structs": 2,
+      "classes": 4
+    },
+    "/Script/TimeManagement": {
+      "enums": 1,
+      "structs": 0,
+      "classes": 3
+    },
+    "/Script/TimiAudioProfiler": {
+      "enums": 2,
+      "structs": 1,
+      "classes": 2
+    },
+    "/Script/Triangulator": {
+      "enums": 0,
+      "structs": 1,
+      "classes": 1
+    },
+    "/Script/UE4Singletons": {
+      "enums": 2,
+      "structs": 1,
+      "classes": 4
+    },
+    "/Script/UIClipMap": {
+      "enums": 1,
+      "structs": 0,
+      "classes": 2
+    },
+    "/Script/UIParticular": {
+      "enums": 2,
+      "structs": 0,
+      "classes": 5
+    },
+    "/Script/UITween": {
+      "enums": 2,
+      "structs": 3,
+      "classes": 3
+    },
+    "/Script/UMG": {
+      "enums": 22,
+      "structs": 43,
+      "classes": 121
+    },
+    "/Script/UMGSplineArea": {
+      "enums": 1,
+      "structs": 2,
+      "classes": 1
+    },
+    "/Script/UMGToolKits": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 13
+    },
+    "/Script/UObjectPlugin": {
+      "enums": 0,
+      "structs": 1,
+      "classes": 1
+    },
+    "/Script/UdpMessaging": {
+      "enums": 1,
+      "structs": 1,
+      "classes": 1
+    },
+    "/Script/UploadToolsModule": {
+      "enums": 1,
+      "structs": 3,
+      "classes": 4
+    },
+    "/Script/VFXDebuggerPSProfileRuntime": {
+      "enums": 2,
+      "structs": 2,
+      "classes": 0
+    },
+    "/Script/VFXExtensions": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 3
+    },
+    "/Script/VFXExtensionsSplineTool": {
+      "enums": 1,
+      "structs": 0,
+      "classes": 1
+    },
+    "/Script/VariantManagerContent": {
+      "enums": 1,
+      "structs": 2,
+      "classes": 13
+    },
+    "/Script/VirtualMaterialRuntime": {
+      "enums": 1,
+      "structs": 14,
+      "classes": 3
+    },
+    "/Script/VisibilityCache": {
+      "enums": 0,
+      "structs": 5,
+      "classes": 2
+    },
+    "/Script/WaterFallScrollBox": {
+      "enums": 2,
+      "structs": 0,
+      "classes": 3
+    },
+    "/Script/WeGameSDK": {
+      "enums": 7,
+      "structs": 9,
+      "classes": 2
+    },
+    "/Script/WeaponDataSystem": {
+      "enums": 4,
+      "structs": 16,
+      "classes": 15
+    },
+    "/Script/WebBrowser": {
+      "enums": 0,
+      "structs": 3,
+      "classes": 0
+    },
+    "/Script/WebBrowserTexture": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 1
+    },
+    "/Script/WebBrowserWidget": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 2
+    },
+    "/Script/WidgetCarousel": {
+      "enums": 0,
+      "structs": 2,
+      "classes": 0
+    },
+    "/Script/XPBDPhysicsControlRuntime": {
+      "enums": 4,
+      "structs": 29,
+      "classes": 2
+    },
+    "/Script/XeSSBlueprint": {
+      "enums": 1,
+      "structs": 0,
+      "classes": 1
+    },
+    "/Script/ZZAnimationLib": {
+      "enums": 12,
+      "structs": 65,
+      "classes": 7
+    },
+    "/Script/ZipLib": {
+      "enums": 3,
+      "structs": 2,
+      "classes": 8
+    },
+    "/Script/libzstd": {
+      "enums": 0,
+      "structs": 0,
+      "classes": 1
+    },
+    "/Script/slua_unreal": {
+      "enums": 2,
+      "structs": 2,
+      "classes": 17
+    }
+  }
+}

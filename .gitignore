@@ -1,0 +1,19 @@
+# c:/Users/bannei/Downloads/delta-force_SDK/.gitignore
+# Build artifacts
+Source/**/[Bb]in/
+Source/**/[Oo]bj/
+.vs/
+*.user
+*.suo
+
+# Extracted binaries & Android containers (exceed GitHub 100 MB limit)
+*.so
+*.xapk
+*.apks
+*.apk
+*.zip
+
+# Timestamped dump run outputs & debug builds (keep compiled Release tool in output/)
+/output/*/
+/output/Debug/
+*.log
